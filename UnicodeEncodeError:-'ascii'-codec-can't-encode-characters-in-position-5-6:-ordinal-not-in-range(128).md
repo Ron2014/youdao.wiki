@@ -1,5 +1,6 @@
 # UnicodeEncodeError: 'ascii' codec can't encode characters in position 5-6: ordinal not in range(128)
 
+```
 Traceback (most recent call last):
   File "/root/youdao/main.py", line 242, in <module>
     main()
@@ -10,6 +11,7 @@ Traceback (most recent call last):
   File "/root/youdao/main.py", line 36, in show_result
     print colored(u'美音:', 'blue'), colored('[%s]' % result['basic']['us-phonetic'], 'green'),
 UnicodeEncodeError: 'ascii' codec can't encode characters in position 5-6: ordinal not in range(128)
+```
 
 # 解决方案
 
